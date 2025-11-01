@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtFav - Ropa y Accesorios de tus cantantes Favoritos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <img src="logo.jpg" alt="ArtFav Logo"> <h1>ArtFav</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#colecciones">Colecciones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon">
+            <button id="cart-btn">🛒 Carrito (<span id="cart-count">0</span>)</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-section">
+            <div class="hero-content">
+                <h2>Viste la Música. Vive el Estilo.</h2>
+                <p>La colección más exclusiva de ropa y accesorios inspirados en tus cantantes favoritos.</p>
+                <a href="#productos" class="cta-button">Explora la Tienda</a>
+            </div>
+        </section>
+
+        <section id="productos" class="product-gallery">
+            <h3>🔥 Productos Destacados</h3>
+            <div class="product-grid">
+                <div class="product-card" data-id="1" data-name="Sudadera Billie" data-price="45.000">
+                    <img src="producto1.jpg" alt="Sudadera de gira de cantante" class="product-image">
+                    <h4>Sudadera "HMHAS"</h4>
+                    <p class="price">$45.000</p>
+                    <button class="add-to-cart">Añadir al Carrito</button>
+                </div>
+
+                <div class="product-card" data-id="2" data-name="Collar" data-price="19.500">
+                    <img src="producto2.jpg" alt="Collar Blohsh " class="product-image">
+                    <h4>Collar Blohsh</h4>
+                    <p class="price">$19.500</p>
+                    <button class="add-to-cart">Añadir al Carrito</button>
+                </div>
+
+                <div class="product-card" data-id="3" data-name="Shorts BE" data-price="29.000">
+                    <img src="producto3.jpg" alt="Shorts BE" class="product-image">
+                    <h4>Shorts Exclusivo</h4>
+                    <p class="price">$29.000</p>
+                    <button class="add-to-cart">Añadir al Carrito</button>
+                </div>
+        </section>
+
+        <section id="colecciones" class="collections-section">
+            <h3>🎧 Colecciones Especiales</h3>
+            <div class="collection-list">
+                <div class="collection-item">
+                    <img src="colección1.jpg" alt="Colección Pop" class="collection-image">
+                    <h4>Bad Bunny Pop</h4>
+                    <p>Sueters de UVST.</p>
+                    <a href="#" class="view-collection">Ver Colección</a>
+                </div>
+                <div class="collection-item">
+                    <img src="coleccion2.jpg" alt="Colección Wristband" class="collection-image">
+                    <h4>Bad Bunny Wristband</h4>
+                    <p>Manilla de EUTDM</p>
+                    <a href="#" class="view-collection">Ver Colección</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h4>🛒 Tu Carrito</h4>
+            <ul id="cart-items-list">
+                </ul>
+            <p class="cart-total">Total: $<span id="cart-total-amount">0.00</span></p>
+            <button class="checkout-btn">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <footer id="contacto">
+        <p>&copy; 2025 ArtFav. Todos los derechos reservados.</p>
+        <div class="social-links">
+            <a href="https://www.instagram.com/ocasio_maryana?igsh=MWgxenByNW5nOGxkaw==">Instagram</a> | 
+            <a href="https://www.tiktok.com/@ocasiobenito_18?_t=ZS-90qxoue85iB&_r=1">TikTok</a> | 
+            <a href="3044865837">Contacto</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
